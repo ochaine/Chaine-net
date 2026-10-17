@@ -1,0 +1,1 @@
+{"dependencies":{"serve":"^14.2.5"},"description":"chaine.net personal landing page","name":"chaine-net","private":true,"scripts":{"start":"serve -s . -l tcp://0.0.0.0:$PORT"},"version":"1.0.0"}

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Olivier Chaine</title>
+<meta name="description" content="Olivier Chaine — CTO, Entrepreneur, Pilot.">
+<style>
+  :root {
+    --bg: #faf9f7;
+    --ink: #1c1a17;
+    --muted: #6b6560;
+    --accent: #b3541e;
+    --line: #e5e0d8;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 3rem 1.5rem;
+    line-height: 1.6;
+  }
+  main {
+    max-width: 34rem;
+    width: 100%;
+    text-align: center;
+  }
+  h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(2.2rem, 6vw, 3rem);
+    font-weight: 400;
+    letter-spacing: 0.01em;
+    margin-bottom: 0.35rem;
+  }
+  .tagline {
+    color: var(--accent);
+    font-size: 0.95rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    margin-bottom: 1.75rem;
+  }
+  .rule {
+    width: 3rem;
+    height: 2px;
+    background: var(--line);
+    margin: 0 auto 1.75rem;
+  }
+  .bio {
+    color: var(--muted);
+    font-size: 1.02rem;
+    margin-bottom: 2.25rem;
+    text-wrap: pretty;
+  }
+  nav.links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+    justify-content: center;
+  }
+  nav.links a {
+    display: inline-block;
+    padding: 0.6rem 1.35rem;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    color: var(--ink);
+    text-decoration: none;
+    font-size: 0.92rem;
+    letter-spacing: 0.02em;
+    background: #fff;
+    transition: border-color 0.2s ease, transform 0.2s ease;
+  }
+  nav.links a:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+    transform: translateY(-1px);
+  }
+  footer {
+    margin-top: 3rem;
+    color: var(--muted);
+    font-size: 0.8rem;
+    opacity: 0.75;
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>Olivier Chaine</h1>
+  <p class="tagline">CTO &middot; Entrepreneur &middot; <em>Pilot</em></p>
+  <div class="rule"></div>
+  <p class="bio">
+    Hey there, I&rsquo;m Olivier. I&rsquo;ve been a CTO, entrepreneur, pilot,
+    father, and develop real estate in my spare time. I might be living in the
+    San Francisco Bay Area, but you&rsquo;ll find me just as often in
+    Los Angeles, in France, or on a plane. I&rsquo;m a fan of startups,
+    technology, and entrepreneurship &mdash; and of the outdoors and cycling.
+  </p>
+  <nav class="links">
+    <a href="https://www.instagram.com/ollie360/" rel="me noopener">Instagram</a>
+    <a href="https://facebook.com/olivierc" rel="me noopener">Facebook</a>
+    <a href="https://x.com/ollie360" rel="me noopener">X</a>
+    <a href="https://www.linkedin.com/in/chaine/" rel="me noopener">LinkedIn</a>
+    <a href="mailto:olivier@chaine.net" rel="me">Email</a>
+  </nav>
+  <footer>&copy; Olivier Chaine</footer>
+</main>
+</body>
+</html>
